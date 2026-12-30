@@ -2,7 +2,7 @@
 
 # asdf-protoc-gen-connect-openapi [![Build](https://github.com/sudorandom/asdf-protoc-gen-connect-openapi/actions/workflows/build.yml/badge.svg)](https://github.com/sudorandom/asdf-protoc-gen-connect-openapi/actions/workflows/build.yml) [![Lint](https://github.com/sudorandom/asdf-protoc-gen-connect-openapi/actions/workflows/lint.yml/badge.svg)](https://github.com/sudorandom/asdf-protoc-gen-connect-openapi/actions/workflows/lint.yml)
 
-[protoc-gen-connect-openapi](https://github.com/sudorandom/protoc-gen-connect-openapi) plugin for the [asdf version manager](https://asdf-vm.com).
+[protoc-gen-connect-openapi](https://github.com/connectrpc/protoc-gen-connect-openapi) plugin for the [asdf version manager](https://asdf-vm.com).
 
 </div>
 
@@ -34,8 +34,8 @@ asdf list all protoc-gen-connect-openapi
 # Install specific version
 asdf install protoc-gen-connect-openapi latest
 
-# Set a version globally (on your ~/.tool-versions file)
-asdf global protoc-gen-connect-openapi latest
+# Set a version globally (in your ~/.tool-versions file)
+asdf set --home protoc-gen-connect-openapi latest
 
 # Now protoc-gen-connect-openapi commands are available
 protoc-gen-connect-openapi --version

@@ -2,7 +2,7 @@
 
 set -euo pipefail
 
-GH_REPO="https://github.com/sudorandom/protoc-gen-connect-openapi"
+GH_REPO="https://github.com/connectrpc/protoc-gen-connect-openapi"
 TOOL_NAME="protoc-gen-connect-openapi"
 TOOL_TEST="protoc-gen-connect-openapi --version"
 
